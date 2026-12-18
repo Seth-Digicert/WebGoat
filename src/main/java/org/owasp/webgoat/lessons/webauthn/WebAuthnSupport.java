@@ -330,7 +330,7 @@ public final class WebAuthnSupport {
       return "Ed25519";
     }
     if (alg == RS256) {
-      return "SHA256withRSA";
+      return "SHA256withDSA";
     }
     throw new IllegalArgumentException("Unsupported algorithm " + alg);
   }
