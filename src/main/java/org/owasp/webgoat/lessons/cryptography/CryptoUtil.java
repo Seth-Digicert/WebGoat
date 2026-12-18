@@ -64,7 +64,7 @@ public class CryptoUtil {
 
     try {
       // Initiate signature verification
-      Signature instance = Signature.getInstance("SHA256withRSA");
+      Signature instance = Signature.getInstance("ML-DSA");
       instance.initSign(privateKey);
       instance.update(message.getBytes("UTF-8"));
 
@@ -93,7 +93,7 @@ public class CryptoUtil {
       byte[] decodedSignature = Base64.getDecoder().decode(base64EncSignature);
 
       // Initiate signature verification
-      Signature instance = Signature.getInstance("SHA256withRSA");
+      Signature instance = Signature.getInstance("ML-DSA");
       instance.initVerify(publicKey);
       instance.update(message.getBytes("UTF-8"));
 
